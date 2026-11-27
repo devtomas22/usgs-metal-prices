@@ -10,6 +10,8 @@ covering 1900 to the latest file revision (silver: 2021 update, gold: 2022 updat
 - Files: `data/gold.csv`, `data/silver.csv` - columns
   `year,unit_value_nominal_usd_per_t,unit_value_1998_usd_per_t,usd_per_troy_oz`
 - License: **public domain / CC0 1.0** (see LICENSE) - USGS is a U.S. federal agency.
+- Dedication: USGS works are U.S. Government public domain; this repo is dedicated
+  worldwide via CC0 1.0 (full text in LICENSE)
 - Caveat: DS140 "unit value" = value of U.S. apparent consumption per metric ton -
   an annual price *proxy*, not a quoted market fix. The `usd_per_troy_oz` column is
   the constant-unit conversion nominal $/t / 32150.746575 (troy oz per tonne).

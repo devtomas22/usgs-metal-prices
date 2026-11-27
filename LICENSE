@@ -1,21 +1,3 @@
-# License — Public Domain / CC0 1.0
-
-The data in this repository (data/gold.csv, data/silver.csv) is extracted from
-U.S. Geological Survey Data Series 140, "Historical Statistics for Mineral and Material
-Commodities in the United States". USGS publications and data are works of the
-U.S. Federal Government, not subject to copyright protection (public domain).
-
-Source pages:
-  https://www.usgs.gov/media/files/gold-historical-statistics-data-series-140
-  https://www.usgs.gov/media/files/silver-historical-statistics-data-series-140
-Modifications: Gold & Silver statistics sheets were converted to CSV; values are
-               unaltered apart from adding an implied USD-per-troy-ounce column.
-
-This repository — code and data — is dedicated to the public domain worldwide via the
-CC0 1.0 Universal waiver (full legal text below; also at
-https://creativecommons.org/publicdomain/zero/1.0/).
-
-----------------------------------------------------------------------------
 Creative Commons Legal Code
 
 CC0 1.0 Universal
